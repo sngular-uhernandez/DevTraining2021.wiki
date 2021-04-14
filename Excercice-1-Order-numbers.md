@@ -2,11 +2,6 @@ The task is to make a function that can take any non-negative integer as an argu
 
 ### Example:
 
-* input: 21445 
-* output: 54421
-
-* input: 145263 
-* output: 654321 
-
-* input: 1254859723 
-* output: 9875543221
+* orderNumbers(21445) -> 54421
+* orderNumbers(145263) -> 654321
+* orderNumbers(1254859723) -> 9875543221
